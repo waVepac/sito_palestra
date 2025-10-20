@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="it-IT">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Panoramica palestra</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Tuo CSS personalizzato -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container d-flex justify-content-center">
+        <a class="navbar-brand mx-auto" href="/">
+            <img src="https://assets.magicline.com/easyfit/online-pages-logo/86a49523-0bbc-43d8-bc94-99c8c87f1735.jpg?Expires=1760810400&Signature=WAYlfA2EnhlxNkFcpfnD5t7hmc-z-5RMj3kvsYYjxay9-NzyL9tjlHjw1W40AQ2uX1HKH-8Em2NXimXYWDl8KQpmvRsrIdt7pOWk7IggOxtCv6ccPIkCDcD~K~9Ta6LMe7dj6JPkCMhaS5jt0Gn04sivR3z9j3UwyKcPgWEXA45jaAbnt61zZMpk2itIdIXpR4pGqMqIq2LbrMMMa-hm4vUb1XSEY1jfdiWIauPTWcJYe5H7LGWkXvN3SdWTQYbVoQcMi5VTk97vCBJbLzexLlMlw2P0F2O0omv2Jd08PxiLIPzr64pq-b1zDRp-qwyCRZyHFFlP1riJ~sl3mP2jeg__&Key-Pair-Id=APKAIYMEPHHS7SD645SQ"
+                alt="EasyFit Logo" style="height: 50px;" />
+        </a>
+    </div>
+</nav>
+
+<body class="bg-light text-dark">
+    <div id="app" class="container py-4">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="header__teaser-background" style="
+    background-image: url('https://assets.magicline.com/easyfit/online-pages-images/e730c187-4b08-4831-8c86-29c65c68c924.jpg?Expires=1760918400&Signature=QNodOBZZMvRSDIlNAtP1ZFTxgHBx8~iXLOY3twcWlw2zsoZ5NKTokXMcU6NMtDE3KZdWDgdxZtRESoWNq35mtUfFyVUqA67F5juJjIM1Dnea33cEln7AjLkx0-6AIroVSNEAF35K4-gn-c~yPP7dDkiAYJGh6E2qj47klkOhMmrK9UWNTcw1-KSB4fqC-Av55hpKrIuEEsQsRjAx94XY6tYP5P0mU7072OYtZntxwb6lnC2X4Vf3XF5CEXQKacIpuHqx2RxUJwp-odVnw1j6VY5jjw9eukDlinP-tv~xbLvdHNIEGP1qSU87XsdBmx85OF3qlnnVlXZEA9OV0Y-RnQ__&Key-Pair-Id=APKAIYMEPHHS7SD645SQ');
+  "></div>
+
+            <div class="header__content">
+                <h1 class="header__h1">
+                    Trasforma i tuoi obiettivi in risultati:<br />
+                    inizia il tuo percorso
+                </h1>
+            </div>
+        </header>
+
+        <!-- Main -->
+        <main>
+            <div id="container" class="d-flex gap-4 justify-content-center" style="max-width: 1100px; margin: 0 auto;">
+                <ul id="leftCol" class="studio-list d-flex flex-nowrap list-unstyled p-0 m-0 justify-content-center"
+                    style="overflow-x: visible; flex: 1; gap: 1rem; max-width: 1100px;">
+                    <!-- Card Sede 1 -->
+                    <li class="studio-list__item card shadow-sm card-hover" data-sede="fiumicino"
+                        style="min-width: 366px; max-width: 366px;">
+                        <div class="card-body d-flex flex-column h-100">
+                            <h5 class="card-title fw-bold">Easy Fit Fiumicino</h5>
+                            <p class="card-text small text-muted mb-2 text-dark">
+                                📍 Piazza Gen. C. A. Dalla Chiesa 40<br />
+                                00054 Fiumicino asjhgdvfiwegfdil
+                            </p>
+                            <ul class="list-unstyled small text-dark mb-3">
+                                <li>✔ Iscrizione prenotabile</li>
+                                <li>✔ Allenamento di prova disponibile</li>
+                            </ul>
+
+                            <div class="buttons d-grid gap-2 mt-auto">
+                                <a href="/trial-session/1210586900"
+                                    class="link-as-button buttonc buttonc--fullwidth buttonc--color-grey buttonc--hover-scale"
+                                    data-role="trial-training-button">
+                                    <span>Allenamento di prova</span>
+                                </a>
+                                <button
+                                    class="link-as-button buttonc buttonc--fullwidth buttonc--color-danger buttonc--hover-scale all-tariffe-btn"
+                                    data-sede="fiumicino" data-role="all-rates-button">
+                                    <span>Tutte le tariffe</span>
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- Card Sede 2 -->
+                    <li class="studio-list__item card shadow-sm card-hover" data-sede="casal"
+                        style="min-width: 366px; max-width: 366px;">
+                        <div class="card-body d-flex flex-column h-100">
+                            <h5 class="card-title fw-bold">Easyfit - Casal Monastero</h5>
+                            <p class="card-text small text-muted mb-2">
+                                📍 Viale Della Torre di Pratolungo 19<br />
+                                00131 Roma
+                            </p>
+                            <ul class="list-unstyled small text-dark mb-3">
+                                <li>✔ Iscrizione prenotabile</li>
+                                <li>✔ Allenamento di prova disponibile</li>
+                            </ul>
+                            <div class="buttons d-grid gap-2 mt-auto">
+                                <a href="/trial-session/1210586900"
+                                    class="link-as-button buttonc buttonc--fullwidth buttonc--color-grey buttonc--hover-scale"
+                                    data-role="trial-training-button">
+                                    <span>Allenamento di prova</span>
+                                </a>
+                                <button
+                                    class="link-as-button buttonc buttonc--fullwidth buttonc--color-danger buttonc--hover-scale all-tariffe-btn"
+                                    data-sede="casal" data-role="all-rates-button">
+                                    <span>Tutte le tariffe</span>
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- Card Sede 3 -->
+                    <li class="studio-list__item card shadow-sm card-hover" data-sede="trastevere"
+                        style="min-width: 366px; max-width: 366px;">
+                        <div class="card-body d-flex flex-column h-100">
+                            <h5 class="card-title fw-bold">Easyfit - Trastevere</h5>
+                            <p class="card-text small text-muted mb-2">
+                                📍 Viale Trastevere 205<br />
+                                00158 Roma
+                            </p>
+                            <ul class="list-unstyled small text-dark mb-3">
+                                <li>✔ Iscrizione prenotabile</li>
+                                <li>✔ Allenamento di prova disponibile</li>
+                            </ul>
+                            <div class="buttons d-grid gap-2 mt-auto">
+                                <a href="/trial-session/1210586900"
+                                    class="link-as-button buttonc buttonc--fullwidth buttonc--color-grey buttonc--hover-scale"
+                                    data-role="trial-training-button">
+                                    <span>Allenamento di prova</span>
+                                </a>
+                                <button
+                                    class="link-as-button buttonc buttonc--fullwidth buttonc--color-danger buttonc--hover-scale all-tariffe-btn"
+                                    data-sede="trastevere" data-role="all-rates-button">
+                                    <span>Tutte le tariffe</span>
+                                </button>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+
+                <!-- Colonna destra: tariffe (inizialmente nascosta) -->
+            </div>
+        </main>
+
+        <!-- Footer -->
+<footer class="bg-light border-top mt-5">
+  <div class="container py-4">
+    <ul class="footer__imprint-nav list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-0">
+      <li>
+        <a href="https://www.easyfitpalestre.it/privacy-easy-fit/" 
+           target="_blank" 
+           rel="noreferrer" 
+           title="Privacy - (si apre in una nuova scheda)" 
+           aria-label="Privacy (si apre in una nuova scheda)">
+          <span>Privacy</span>
+          <span class="visually-hidden">(si apre in una nuova scheda)</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.easyfitpalestre.it/note-legali/" 
+           target="_blank" 
+           rel="noreferrer" 
+           title="Note legali - (si apre in una nuova scheda)" 
+           aria-label="Note legali (si apre in una nuova scheda)">
+          <span>Note legali</span>
+          <span class="visually-hidden">(si apre in una nuova scheda)</span>
+        </a>
+      </li>
+      <li>
+        <button type="button" class="btn btn-link p-0 text-decoration-underline">
+          Impostazioni dei cookie
+        </button>
+      </li>
+    </ul>
+  </div>
+</footer>
+
+    </div>
+
+    <!-- Modal Wizard -->
+<div id="modalWizard" class="modal fade" tabindex="-1" aria-hidden="true" aria-labelledby="modalWizardLabel">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content rounded-4 shadow-lg">
+      <div class="modal-header border-0 pb-0">
+        <h5 class="modal-title" id="modalWizardLabel">Iscrizione tariffa</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Chiudi"></button>
+      </div>
+      <div class="modal-body">
+        <div class="wizard" data-role="rate-bundles-wizard" data-scan-target="true">
+          <div class="wizard__nav mb-4">
+            <ul class="nav nav-tabs justify-content-between" role="tablist">
+              <li class="nav-item flex-fill text-center">
+                <a href="#" class="nav-link active fw-semibold" data-step="0" tabindex="-1">Dati personali</a>
+              </li>
+              <li class="nav-item flex-fill text-center">
+                <a href="#" class="nav-link" data-step="1" tabindex="-1">Indirizzo + data di nascita</a>
+              </li>
+              <li class="nav-item flex-fill text-center">
+                <a href="#" class="nav-link" data-step="2" tabindex="-1">Informazioni fiscali</a>
+              </li>
+              <li class="nav-item flex-fill text-center">
+                <a href="#" class="nav-link" data-step="3" tabindex="-1">Controllo dati</a>
+              </li>
+              <li class="nav-item flex-fill text-center">
+                <a href="#" class="nav-link" data-step="4" tabindex="-1">Pagamento</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="wizard-progress mb-4" style="height: 8px; background: #e9ecef; border-radius: 4px; overflow: hidden;">
+            <div class="wizard-progress-bar bg-primary" id="wizardProgressBar" style="width: 20%; height: 100%; transition: width 0.4s ease;"></div>
+          </div>
+
+          <div class="wizard__content pt-3">
+            <!-- Step 0 -->
+            <div class="wizard-step active" data-step="0">
+              <fieldset>
+                <fieldset class="field-radio field-radio--horizontal mb-3" aria-invalid="false">
+                  <legend>I miei dati</legend>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" id="genderFemale" name="gender" value="FEMALE" required>
+                    <label class="form-check-label" for="genderFemale">Signora</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" id="genderMale" name="gender" value="MALE" required>
+                    <label class="form-check-label" for="genderMale">Signor</label>
+                  </div>
+                  <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" id="genderUnisex" name="gender" value="UNISEX" required>
+                    <label class="form-check-label" for="genderUnisex">Unisex</label>
+                  </div>
+                </fieldset>
+
+                <fieldset class="mb-3">
+                  <legend class="visually-hidden">Nome e Cognome</legend>
+                  <div class="row g-2">
+                    <div class="col">
+                      <input type="text" class="form-control" id="firstName" placeholder="Nome" required autocomplete="given-name">
+                    </div>
+                    <div class="col">
+                      <input type="text" class="form-control" id="lastName" placeholder="Cognome" required autocomplete="family-name">
+                    </div>
+                  </div>
+                </fieldset>
+
+                <fieldset>
+                  <legend>Contatto</legend>
+                  <div class="row g-2">
+                    <div class="col">
+                      <input type="email" class="form-control" id="email" placeholder="E-Mail" required autocomplete="email">
+                    </div>
+                    <div class="col">
+                      <input type="tel" class="form-control" id="phone" placeholder="Telefono" required autocomplete="tel">
+                    </div>
+                  </div>
+                </fieldset>
+              </fieldset>
+            </div>
+
+            <!-- Step 1 -->
+            <div class="wizard-step d-none" data-step="1">
+              <fieldset>
+                <legend>Indirizzo</legend>
+                <div class="mb-3">
+                  <input type="text" class="form-control" id="indirizzo" placeholder="Indirizzo" required autocomplete="street-address">
+                </div>
+                <div class="mb-3">
+                  <input type="date" class="form-control" id="dataNascita" placeholder="Data di nascita" required>
+                </div>
+              </fieldset>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="wizard-step d-none" data-step="2">
+              <fieldset>
+                <legend>Informazioni fiscali</legend>
+                <div class="mb-3">
+                  <input type="text" class="form-control" id="codiceFiscale" placeholder="Codice fiscale" required pattern="[A-Za-z0-9]{16}" maxlength="16" minlength="16" autocomplete="off">
+                  <div class="form-text">Inserisci 16 caratteri alfanumerici</div>
+                </div>
+              </fieldset>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="wizard-step d-none" data-step="3">
+              <fieldset>
+                <legend>Controlla i dati</legend>
+                <div id="riepilogoDati" class="mb-3" style="white-space: pre-wrap; background: #f8f9fa; padding: 1rem; border-radius: 0.25rem; max-height: 200px; overflow-y: auto;">
+                </div>
+                <div class="form-check">
+                  <input type="checkbox" class="form-check-input" id="accettoPrivacy" required>
+                  <label class="form-check-label" for="accettoPrivacy">
+                    Dichiaro di aver letto e accettato il trattamento dei dati personali
+                  </label>
+                </div>
+              </fieldset>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="wizard-step d-none" data-step="4">
+              <fieldset>
+                <legend>Pagamento</legend>
+                <div class="mb-3">
+                  <label for="cardNumber" class="form-label">Numero carta di credito</label>
+                  <input type="text" class="form-control" id="cardNumber" placeholder="1234 5678 9012 3456" required pattern="\d{16}" maxlength="16" minlength="16" autocomplete="cc-number">
+                  <div class="form-text">Inserisci 16 cifre senza spazi.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="expiryDate" class="form-label">Data di scadenza</label>
+                  <input type="month" class="form-control" id="expiryDate" required autocomplete="cc-exp">
+                </div>
+
+                <div class="mb-3">
+                  <label for="cvv" class="form-label">CVV</label>
+                  <input type="text" class="form-control" id="cvv" placeholder="123" required pattern="\d{3}" maxlength="3" minlength="3" autocomplete="cc-csc">
+                </div>
+              </fieldset>
+            </div>
+          </div>
+
+          <div class="wizard__button-wrapper mt-4 d-flex justify-content-between">
+            <button type="button" class="btn btn-outline-secondary rounded-pill px-4" id="prevStepBtn" disabled>Indietro</button>
+            <button type="button" class="btn btn-primary rounded-pill px-4" id="nextStepBtn">Continua</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+        <!-- Bootstrap JS + Popper -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/script.js"></script>
+</body>
+
+</html>
